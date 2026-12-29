@@ -1,0 +1,9 @@
+project: savantenvs/lwmem
+target: fuzz_lwmem_regions
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_lwmem_regions/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lwmem_regions
+    libfuzzer: true
+    timeout: 5
